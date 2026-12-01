@@ -1,6 +1,6 @@
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:6a3de8,100:00d4ff&height=230&section=header&text=Lasal%20Rathnayake&fontSize=62&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=ML%20%26%20AI%20Engineering%20%E2%80%A2%20Agents%20%E2%80%A2%20RAG%20%E2%80%A2%20Forecasting&descSize=20&descAlignY=58" width="100%" alt="Lasal Rathnayake — ML & AI Engineering" />
+  <img src="assets/header.svg" width="100%" alt="Lasal Rathnayake — ML & AI Engineering" />
 </p>
 
 <p align="center">
@@ -228,10 +228,6 @@ Random-Forest regression on market indicators, and a content-based **movie recom
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Lasal0425&theme=tokyonight" width="100%" alt="Profile details" />
-</p>
-
-<p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Lasal0425&theme=tokyonight" height="165" alt="Stats" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Lasal0425&theme=tokyonight" height="165" alt="Top languages" />
 </p>
@@ -250,5 +246,5 @@ Random-Forest regression on market indicators, and a content-based **movie recom
 
 <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:6a3de8,100:0f0c29&height=120&section=footer" width="100%" alt="" />
+  <img src="assets/footer.svg" width="100%" alt="" />
 </p>
