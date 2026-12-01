@@ -1,6 +1,6 @@
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Lasal Rathnayake — ML & AI Engineering" />
+  <img src="assets/banner-top.svg" width="100%" alt="Lasal Rathnayake — ML & AI Engineering" />
 </p>
 
 <p align="center">
@@ -246,5 +246,5 @@ Random-Forest regression on market indicators, and a content-based **movie recom
 
 <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
 <p align="center">
-  <img src="assets/footer.svg" width="100%" alt="" />
+  <img src="assets/banner-bottom.svg" width="100%" alt="" />
 </p>
