@@ -224,23 +224,6 @@ Random-Forest regression on market indicators, and a content-based **movie recom
 </p>
 
 ---
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Lasal0425&theme=tokyonight" height="165" alt="Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Lasal0425&theme=tokyonight" height="165" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Lasal0425&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lasal0425/Lasal0425/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Lasal0425/Lasal0425/output/github-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Lasal0425/Lasal0425/output/github-snake-dark.svg" />
   </picture>
 </p>
 
